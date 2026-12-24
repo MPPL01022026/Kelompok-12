@@ -262,7 +262,7 @@ Ringkasan: prototipe mencakup pesanan, harga, penjualan, dan stok (F1 sampai F6)
 
 Sistem Pencatatan Pesanan Warung Bu Linda menyediakan akses administrator untuk mengelola data pesanan, menu, pelanggan, kalender, dan laporan.
 
-**Link Aplikasi:** [Buka Sistem Pencatatan Pesanan](https://mpp01022026.github.io/Kelompok-12/)
+**Link Aplikasi:** [Buka Sistem Pencatatan Pesanan](https://mppl01022026.github.io/Kelompok-12/)
 
 ### Akun Administrator
 
