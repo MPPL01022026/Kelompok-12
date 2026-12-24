@@ -258,6 +258,28 @@ Ringkasan: prototipe mencakup pesanan, harga, penjualan, dan stok (F1 sampai F6)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+## 🔐 Akses Sistem Pencatatan Pesanan
+
+Sistem Pencatatan Pesanan Warung Bu Linda menyediakan akses administrator untuk mengelola data pesanan, menu, pelanggan, kalender, dan laporan.
+
+**Link Aplikasi:** [Buka Sistem Pencatatan Pesanan](https://mpp01022026.github.io/Kelompok-12/)
+
+### Akun Administrator
+
+| Keterangan | Informasi |
+|---|---|
+| Username | `admin` |
+| Password awal | `admin123` |
+| Hak akses | Administrator |
+
+**Petunjuk Penggunaan:**
+1. Buka link aplikasi.
+2. Masukkan username dan password administrator.
+3. Klik tombol Masuk.
+4. Setelah berhasil login, pengguna dapat mengakses fitur pengelolaan pesanan.
+
+**Catatan:** Password awal dapat diubah melalui menu Kata Sandi pada aplikasi.
+
 <a id="dokumen"></a>
 ## 📄 Dokumen
 
